@@ -1,0 +1,179 @@
+/* RESET CLAVE */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  max-width: 900px;
+  background-color: #2e7d32;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* título navbar */
+.navbar h2 {
+  color: white;
+  margin: 0;
+}
+
+/* botón logout en navbar */
+.navbar .logout-btn {
+  background-color: white;
+  color: #2e7d32;
+  padding: 6px 12px;
+}
+
+.navbar .logout-btn:hover {
+  background-color: #c8e6c9;
+}
+
+/* BODY */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e8f5e9;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 40px;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.container {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 900px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+/* BARRA SUPERIOR (LOGOUT) */
+.top-bar {
+  width: 90%;
+  max-width: 900px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* BOTÓN LOGOUT */
+.logout-btn {
+  width: auto;
+  padding: 10px 20px;
+  background-color: #4caf50;
+  color: white;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.logout-btn:hover {
+  background-color: #388e3c;
+}
+
+/* TITULOS */
+h1, h2 {
+  text-align: center;
+  color: #2e7d32;
+}
+
+h3 {
+  text-align: center;
+  color: #555;
+  margin-bottom: 10px;
+}
+
+/* LOGIN */
+.welcome {
+  text-align: center;
+  color: #1b5e20;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+/* SECCIONES */
+.section {
+  margin-top: 20px;
+  padding: 20px;
+  border-radius: 10px;
+  background-color: #f1f8f4;
+}
+
+/* FORMULARIO GRID */
+.form-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+/* BOTÓN DEL FORM */
+.form-grid button {
+  grid-column: span 2;
+}
+
+/* INPUTS */
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* BOTONES GENERALES */
+button {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  background-color: #4caf50;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #388e3c;
+}
+
+/* LISTA */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+
+li {
+  margin-top: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 12px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+}
+
+/* BOTÓN ELIMINAR */
+li button {
+  width: auto;
+  background-color: #e53935;
+  padding: 6px 12px;
+}
+
+li button:hover {
+  background-color: #c62828;
+}
